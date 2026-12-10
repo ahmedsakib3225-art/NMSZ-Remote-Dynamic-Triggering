@@ -1,0 +1,4 @@
+Region,Catalog_Version,Event,Before,After,Count_Difference,Binomial_p,Matched_Random_Date_p,Mean_Control_Difference,Control_95th_Percentile,Holm_Adjusted_p
+Broad,Original_Events,Maule 2010,0,3,3,0.125,0.066993300669933,0.0792,3.0,0.200979902009799
+Broad,Original_Events,Tohoku 2011,3,1,-2,0.9375,0.9048095190480951,-0.0395,3.0,0.9048095190480951
+Broad,Original_Events,Indian Ocean 2012,1,2,1,0.5,0.43025697430256976,0.0271,5.0,0.8605139486051395

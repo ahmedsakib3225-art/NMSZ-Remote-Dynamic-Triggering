@@ -1,0 +1,3 @@
+Station,Reported_Sensitivity,Sensitivity_Frequency_Hz,Evaluated_At_Reference_Frequency,Evaluated_to_Reported_Ratio,Product_of_Stage_Gains
+MPH,850931000.0,1.0,356906201057669.8,419430.2488188464,354541685991966.0
+PBMO,841143000.0,1.0,841142895.3538771,0.9999998755905679,835570296.0

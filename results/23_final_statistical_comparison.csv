@@ -1,0 +1,13 @@
+Region,Catalog_Version,Event,Before,After,Count_Difference,Binomial_p,Matched_Random_Date_p,Mean_Control_Difference,Control_95th_Percentile
+Broad,Original_Events,Maule 2010,0,3,3,0.125,0.066993300669933,0.0792,3.0
+Broad,Original_Events,Tohoku 2011,3,1,-2,0.9375,0.9048095190480951,-0.0395,3.0
+Broad,Original_Events,Indian Ocean 2012,1,2,1,0.5,0.43025697430256976,0.0271,5.0
+Broad,Cluster_Representatives,Maule 2010,0,2,2,0.25,0.10868913108689131,0.0282,2.0
+Broad,Cluster_Representatives,Tohoku 2011,3,1,-2,0.9375,0.9282071792820717,-0.038,2.0
+Broad,Cluster_Representatives,Indian Ocean 2012,1,2,1,0.5,0.4286571342865713,0.0024,4.0
+Exploratory_Core,Original_Events,Maule 2010,0,3,3,0.125,0.034396560343965606,0.0832,2.0
+Exploratory_Core,Original_Events,Tohoku 2011,3,1,-2,0.9375,0.9048095190480951,0.0168,3.0
+Exploratory_Core,Original_Events,Indian Ocean 2012,1,1,0,0.75,0.6182381761823817,0.0455,4.0
+Exploratory_Core,Cluster_Representatives,Maule 2010,0,2,2,0.25,0.10868913108689131,0.0322,2.0
+Exploratory_Core,Cluster_Representatives,Tohoku 2011,3,1,-2,0.9375,0.9282071792820717,0.0183,2.0
+Exploratory_Core,Cluster_Representatives,Indian Ocean 2012,1,1,0,0.75,0.6160383961603839,0.0159,3.0

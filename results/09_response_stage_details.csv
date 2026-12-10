@@ -1,0 +1,8 @@
+Station,Stage,Stage_Type,Stage_Gain,Stage_Gain_Frequency,Input_Units,Output_Units,Normalization_Factor,Normalization_Frequency
+MPH,1,PolesZerosResponseStage,2015.34,1.0,m/s,V,0.08892048831962274,1.0
+MPH,2,CoefficientsTypeResponseStage,419430.0,1.0,V,counts,,
+MPH,3,FIRResponseStage,419430.0,1.0,counts,counts,,
+MPH,4,FIRResponseStage,1.0,0.0,counts,counts,,
+PBMO,1,PolesZerosResponseStage,1992.0,1.0,m/s,V,0.08892048831962274,1.0
+PBMO,2,CoefficientsTypeResponseStage,419463.0,0.0,V,counts,,
+PBMO,3,FIRResponseStage,1.0,0.0,counts,counts,,

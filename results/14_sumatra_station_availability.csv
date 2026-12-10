@@ -1,0 +1,7 @@
+Station,Location,Status,Reason,Sample_Available,Orientation_OK,BHZ_Response_Ratio,BHN_Response_Ratio,BHE_Response_Ratio
+PVMO,,Candidate usable,Initial data and response checks passed,True,True,1.0000225852438605,1.0000225852438605,1.0000225852438605
+PBMO,,Candidate usable,Initial data and response checks passed,True,True,0.9999998755905679,0.9999995603720194,1.000000591756498
+UTMT,01,Candidate usable,Initial data and response checks passed,True,True,0.9999998489391896,0.9999998489391896,0.9999998489391896
+SIUC,00,Candidate usable,Initial data and response checks passed,True,True,1.0000003419339987,1.0000004006662861,0.9999996903818008
+FVM,,Unavailable,No waveform data for sample interval,False,True,1.0008554199784458,1.0008554199784458,1.0008554199784458
+MPH,,Review,Response sensitivity mismatch,True,True,419430.2488188464,419430.2488188464,419430.2488188464

@@ -1,0 +1,2 @@
+Original_Records,Valid_Records,Invalid_or_Missing_Records,Duplicated_ID_Rows,Duplicated_Attribute_Rows,Non_Earthquake_Rows,Magnitude_Types,Min_Latitude,Max_Latitude,Min_Longitude,Max_Longitude,Original_Search_Bounds_Verified
+1192,1192,0,0,0,0,4,35.021,37.9745,-91.4615,-88.3216667,False

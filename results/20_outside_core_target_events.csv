@@ -1,0 +1,2 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource,Target_Event,Days_From_Arrival
+2012-04-12 03:24:30.060000+00:00,35.6568333,-91.4163333,3.01,2.0,md,13,131.0,,0.18,nm,nm609375,2016-04-07T19:23:38.920Z,"4 km NE of Oil Trough, Arkansas",earthquake,1.2,2.4,0.114,2.0,reviewed,nm,nm,Indian Ocean 2012,0.7299714839699074
